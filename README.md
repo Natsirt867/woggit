@@ -10,7 +10,9 @@ and export them.
 > public beta is planned but not yet available, so there is no download here.
 > Windows / MSVC only.
 
-![woggit animated particle and ribbon effects](docs/media/particles.gif)
+<p align="center">
+  <img src="docs/media/particles.gif" alt="woggit animated particle and ribbon effects">
+</p>
 
 ## Features
 
@@ -86,10 +88,10 @@ and export them.
 
 ### Inspection & Diagnostics
 
-- **Properties panel**: friendly actions first, then materials, texture paths,
-  WMO group data, M2 animation data, and raw chunk details.
+- **Preferences panel**: rendering and display settings (shadows, glow/bloom,
+  draw distance), data paths, and rebindable keybinds.
 
-  ![Properties panel](docs/media/properties.png)
+  ![Preferences panel](docs/media/preferences.png)
 
 - **Asset Browser** for the full game asset tree.
 
